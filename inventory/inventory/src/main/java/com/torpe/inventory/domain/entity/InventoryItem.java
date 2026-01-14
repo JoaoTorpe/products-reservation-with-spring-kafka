@@ -2,7 +2,7 @@ package com.torpe.inventory.domain.entity;
 
 import jakarta.persistence.*;
 
-@Entity(name = "INVENTORY_ITEM")
+@Entity
 public class InventoryItem {
 
     @Id

@@ -16,7 +16,7 @@ public class InventoryConsumer {
     private InventoryService inventoryService;
     private ObjectMapper objectMapper;
 
-    public InventoryConsumer(ObjectMapper objectMapper ,InventoryService inventoryService) {
+    public InventoryConsumer(ObjectMapper objectMapper, InventoryService inventoryService) {
         this.objectMapper = objectMapper;
         this.inventoryService = inventoryService;
     }
