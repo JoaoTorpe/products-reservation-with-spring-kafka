@@ -41,13 +41,6 @@ public class OrderService {
         reserveOrderItems(order);
     }
 
-    public void updateOrderStatus(Order order, OrderStatus orderStatus){
-
-    }
-
-    public void sendOrderToPayment(){
-
-    }
 
     private void reserveOrderItems(Order order) throws JsonProcessingException {
         KafkaEvent event = new KafkaEvent();
@@ -56,8 +49,5 @@ public class OrderService {
         event.setValue(order.getSelectedItems());
         eventPublisher.publishEvent(event);
     }
-
-
-
 
 }
